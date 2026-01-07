@@ -1,0 +1,105 @@
+.add_button{
+  border: none;
+  background-color: #2831d3cb;
+  transition: all ease 0.3s;
+}
+
+.add_button:hover{
+   background-color: #2831d3a8;
+}
+.add_button:active{
+   background-color: #040b69fa;
+}
+
+.Taskinput{
+  display: flex;
+  gap: 10px
+}
+
+.Taskinput input{
+  width: 50rem;
+  font-size: 20px;
+  padding: 4px;
+}
+
+h1{
+  align-items: center;
+}
+
+.wrapper{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  border-radius: 0px;
+  width: 40px;
+  margin-right: 10px;
+  background-color: rgb(233, 224, 224);
+  position: absolute;
+  right: 0;
+}
+
+.delete:hover{
+  background-color: rgb(212, 219, 221) ;
+  border: 1px solid black;
+}
+
+img{
+  width: 20px;
+  height: 20px;
+}
+
+.tasks li{
+  display: flex;
+  padding: 5px;
+  align-items: center;
+  position: relative;
+  
+  height: 50px;
+  background-color: white;
+}
+
+
+.tasks{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 50rem;
+  height: auto;
+  background-color:rgb(236, 230, 230);
+  list-style: none;
+  padding: 20px;
+  margin: 0;
+  margin-top: 20px ;
+}
+
+#checkbox{
+  height:30px;
+  width: 30px;
+  background-color:rgb(236, 230, 230) ;
+  
+}
+
+.text_content{
+  display: flex;
+  flex-direction: column;
+  padding-left: 8px;
+}
+
+.date_created{
+  font-size: 12px;
+  font-family:Arial, Helvetica, sans-serif ;
+  
+}
+
+.task_text{
+  font-weight: 500;
+  
+}
